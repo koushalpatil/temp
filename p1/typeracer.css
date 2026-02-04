@@ -1,0 +1,30 @@
+html
+{
+    height: 100%;
+    width: 100%;
+}
+body
+{
+    margin: 0%;
+    padding: 0%;
+    height: 100%;
+    width: 100%;
+    background-image: url("C:/all html files/Knight/assets/img/hero-bg.png");
+    font-family: "Open Sans", sans-serif;
+    /* font-weight: 400; */
+    font-style: normal;
+}
+.main
+{
+    height: 100%;
+    width: 60%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.started-button
+{
+    width: 12rem; height: 3.5rem; font-size: 1.1rem; color: white; background-color: #7cc576; border: none; border-radius: 0.3rem; cursor: pointer;
+}

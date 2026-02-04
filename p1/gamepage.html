@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="gamepage.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <i class="fa-solid fa-hippo" style="font-size: 3.5rem; margin-right: 0.5%; margin-top: 1%;margin-left: 1%;"></i>
+        <h1 class="main-heading">HippoType</h1>
+        <div class="inner">
+            <div class="type-container">
+                <div class="inner1-type" style="width: 97%;  padding: 2%;height: 18%; border: 2px solid white; margin-bottom: 1.5%; display: flex; justify-content:space-between; align-items: center;">
+                    <span class="timer-title" style="color: #FF8911; ">Get ready to race!</span>
+                    <span class="timer-clock" style="color: white;" ></span>
+                </div>
+                <div class="inner2-type">
+                    <p class="api-para"></p>
+                    <input class="user-input" placeholder="Type Here" maxlength="20" disabled></input>
+                </div>
+                <div class="inner3-type" style="width: 97%; height: 15%; border: 2px solid red; display: flex; justify-content:space-between;padding: 2%; align-items: center;">
+                    
+                    <button class="Menu">Main Menu</button>
+                    <button class="Race_again">Race</button>
+                </div>
+            </div>
+            <div class="analysis">
+                <table>
+                    <tbody>
+                        <tr>
+                            <td class="accuracy1" style="line-height: 2; width: 10rem;">Accuracy:</td>
+                            <td  class="accuracy2" style="line-height: 2;">90%</td>
+                        </tr>
+                        <tr>
+                            <td  style="line-height: 2; width: 10rem; color: white" >WPM:</td>
+                            <td style="line-height: 2; color: white" class="wpm" >32</td>
+                        </tr>
+                        <tr>
+                            <td  class="time1" style="line-height: 2; width: 10rem; color:#F8E559 ;">Time:</td>
+                            <td class="time2" style="line-height: 2; color: #F8E559;">01:32</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+    <script src="gamepage.js"></script>
+</body>
+</html> 
